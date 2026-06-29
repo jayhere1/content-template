@@ -1,0 +1,15 @@
+name: Bronze
+price: '£7.50'
+perUnit: per class
+frequency: 1 class per week
+highlight: false
+note: ''
+features:
+  - Any outdoor session
+  - No booking required
+  - Nutrition guide
+  - 350+ online workouts
+  - Community Facebook group
+order: 1
+stripePriceId: ''
+mode: subscription

@@ -1,0 +1,13 @@
+name: Drop-in
+price: '£10'
+perUnit: per class
+frequency: No membership needed
+highlight: false
+note: ''
+features:
+  - Any outdoor session
+  - No commitment
+  - Pay as you go
+order: 4
+stripePriceId: ''
+mode: payment

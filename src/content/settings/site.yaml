@@ -1,0 +1,21 @@
+name: Acme Fitness Co
+title: Acme Fitness Co | Brutally Good Fitness
+description: >-
+  Outdoor & indoor bootcamp classes, personal training, sports massage, and
+  nutrition. Join the community.
+tagline: Health · Fitness · Recovery
+ownerName: Your Coach
+foundedYear: 2016
+logoSrc: /images/logo.png
+logoAlt: Acme Fitness Co
+logoWidth: 180
+logoHeight: 70
+phone: '01234 567 890'
+email: hello@example.com
+location: City Park
+facebookUrl: ''
+instagramUrl: ''
+accent: '#2563eb'
+accentDark: '#1d4ed8'
+accentLight: '#60a5fa'
+fontFamily: Montserrat

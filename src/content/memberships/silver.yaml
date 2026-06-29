@@ -1,0 +1,15 @@
+name: Silver
+price: '£6.25'
+perUnit: per class
+frequency: 2 classes per week
+highlight: false
+note: ''
+features:
+  - Any outdoor session
+  - No booking required
+  - Nutrition guide
+  - 350+ online workouts
+  - Community Facebook group
+order: 2
+stripePriceId: ''
+mode: subscription

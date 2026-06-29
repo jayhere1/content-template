@@ -1,0 +1,16 @@
+name: Gold
+price: '£3.75'
+perUnit: per class
+frequency: Unlimited (inc. Saturday)
+highlight: true
+note: £5/class Mon-Fri only
+features:
+  - All outdoor sessions
+  - Body MOT every 12 weeks
+  - Nutrition guide
+  - 350+ online workouts
+  - Community Facebook group
+  - Best value membership
+order: 3
+stripePriceId: ''
+mode: subscription
